@@ -11,4 +11,6 @@ public interface SessionRepository extends JpaRepository<Session, Long> {
     List<Session> findByUser_UserId(Long userId);
 
     List<Session> findByPartner_UserId(Long userId);
+    
+    List<Session> findByUser_UserIdOrPartner_UserId(Long userId, Long partnerId);
 }

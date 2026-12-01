@@ -1,0 +1,10 @@
+{
+  "description": "Connect with peers to exchange skills, track learning progress, and collaborate through a friendly platform designed for seamless skill sharing and growth.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

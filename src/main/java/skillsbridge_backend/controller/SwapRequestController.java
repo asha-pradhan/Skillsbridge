@@ -40,4 +40,13 @@ public class SwapRequestController {
 
         return swapRequestService.updateStatus(requestId, status);
     }
+    @GetMapping("/user/{userId}")
+    public List<SwapRequest> getRequestsByUser(@PathVariable Long userId) {
+        List<SwapRequest> sent = swapRequestService.getSentRequests(userId);
+        List<SwapRequest> received = swapRequestService.getReceivedRequests(userId);
+
+        sent.addAll(received);
+
+        return sent;
+    }
 }

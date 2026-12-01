@@ -24,6 +24,8 @@ public class Session {
     private String status;
     private String platform;
     private String type;
+    private String meetingLink;
+    
 
     public Session() {}
 
@@ -97,5 +99,13 @@ public class Session {
 
     public void setType(String type) {
         this.type = type;
+    }
+    
+    public String getMeetingLink() {
+        return meetingLink;
+    }
+
+    public void setMeetingLink(String meetingLink) {
+        this.meetingLink = meetingLink;
     }
 }

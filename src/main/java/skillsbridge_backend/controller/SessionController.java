@@ -38,6 +38,11 @@ public class SessionController {
         return sessionService.getSessionsByPartner(userId);
     }
 
+    @GetMapping("/completed/user/{userId}")
+    public List<Session> getCompletedSessionsByUser(@PathVariable Long userId) {
+        return sessionService.getCompletedSessionsByUser(userId);
+    }
+    
     @PutMapping("/{sessionId}/status")
     public Session updateSessionStatus(
             @PathVariable Long sessionId,

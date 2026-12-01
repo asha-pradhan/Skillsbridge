@@ -1,0 +1,59 @@
+
+### 1. Create a resource
+POST http://localhost:8080/api/resources
+Content-Type: application/json
+
+{
+  "title": "Java Programming Tutorial",
+  "description": "A beginner-friendly Java programming tutorial.",
+  "url": "https://www.youtube.com/watch?v=eIrMbAQSU34",
+  "type": "YouTube",
+  "category": "Programming",
+  "user": {
+    "userId": 1
+  }
+}
+###
+
+
+###
+
+PUT http://localhost:8080/api/resources/1/status?status=APPROVED
+
+Content-Type: application/json
+
+{
+  "status": "APPROVED"
+}
+
+###
+
+GET http://localhost:8080/api/resources
+
+
+###
+
+GET http://localhost:8080/api/resources/user/1
+
+
+###
+
+DELETE http://localhost:8080/api/resources/1
+
+### Approve Resource
+PUT http://localhost:8080/api/resources/3/status?status=APPROVED
+
+### Create Resource
+POST http://localhost:8080/api/resources
+Content-Type: application/json
+
+{
+  "title": "Java Programming Tutorial",
+  "description": "A beginner-friendly Java programming tutorial.",
+  "url": "https://www.youtube.com/watch?v=eIrMbAQSU34",
+  "type": "YouTube",
+  "category": "Tech",
+  "user": {
+    "userId": 1
+  }
+}

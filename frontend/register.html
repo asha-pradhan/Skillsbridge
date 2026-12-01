@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | SkillsBridge</title>
+
+    <link rel="stylesheet" href="css/register.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+        <!-- LEFT SIDE -->
+        <section class="auth-visual">
+
+            <a href="index.html" class="auth-logo">
+                <span class="logo-icon">✦</span>
+                <span>SkillsBridge</span>
+            </a>
+
+
+            <div class="auth-visual-content">
+
+                <p class="auth-small-text">
+                    YOUR JOURNEY STARTS HERE
+                </p>
+
+                <h1>
+                    Learn something.
+                    <br>
+                    Teach something.
+                    <br>
+                    <span>Go somewhere.</span>
+                </h1>
+
+                <p>
+                    Join a community where people exchange skills,
+                    connect with others and grow together.
+                </p>
+
+
+                <!-- MINI METRO JOURNEY -->
+
+                <div class="mini-journey">
+
+                    <div class="journey-line"></div>
+
+                    <div class="mini-station active">
+                        <span>1</span>
+                        <small>Register</small>
+                    </div>
+
+                    <div class="mini-station">
+                        <span>2</span>
+                        <small>Explorer</small>
+                    </div>
+
+                    <div class="mini-station">
+                        <span>3</span>
+                        <small>Connector</small>
+                    </div>
+
+                    <div class="mini-station">
+                        <span>4</span>
+                        <small>Guide</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- RIGHT SIDE -->
+
+        <section class="auth-form-section">
+
+            <div class="auth-form-wrapper">
+
+                <a href="index.html" class="mobile-auth-logo">
+                    ✦ SkillsBridge
+                </a>
+
+
+                <div class="auth-heading">
+
+                    <p class="auth-label">
+                        STATION 01
+                    </p>
+
+                    <h2>
+                        Create your account
+                    </h2>
+
+                    <p>
+                        Start your SkillsBridge journey today.
+                    </p>
+
+                </div>
+
+
+                <form id="registerForm">
+
+
+                    <!-- NAME -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            minlength="6"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- CONFIRM PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="confirmPassword">
+                            Confirm password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Re-enter your password"
+                            minlength="6"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- TERMS -->
+
+                    <label class="checkbox-row">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required
+                        >
+
+                        <span>
+                            I agree to the SkillsBridge
+                            <a href="#">Terms & Conditions</a>
+                        </span>
+
+                    </label>
+
+
+
+                    <!-- ERROR / SUCCESS -->
+
+                    <div
+                        id="registerMessage"
+                        class="form-message"
+                    ></div>
+
+
+
+                    <!-- BUTTON -->
+
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                    >
+                        Create Account
+                        <span>→</span>
+                    </button>
+
+
+                </form>
+
+
+                <p class="auth-switch">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </p>
+
+
+                <p class="auth-note">
+                    Free to use · No payments · Learn & teach together
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/api.js"></script>
+    <script src="js/register.js"></script>
+
+</body>
+
+</html>
